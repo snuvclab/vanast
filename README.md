@@ -52,12 +52,14 @@ The first run downloads the model files from the Hugging Face Hub.
 
 ```bash
 .venv/bin/python inference.py \
-    --person person.jpg \
-    --garment shirt.jpg pants.jpg \
-    --motion motion.mp4 \
-    --prompt "A woman stands against a plain white background. She has long, wavy blonde hair and wears ..." \
+    --person examples/woman/person.jpg \
+    --garment examples/woman/garment-1.jpg examples/woman/garment-2.jpg \
+    --motion examples/woman/motion.mp4 \
+    --prompt "$(cat examples/woman/prompt.txt)" \
     --output outputs/result.mp4
 ```
+
+The people, garments and motions in `examples/` are AI-generated, with [Z-Image](https://huggingface.co/Tongyi-MAI/Z-Image) and [Wan2.1](https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B).
 
 | Input | Notes |
 |---|---|

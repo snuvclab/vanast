@@ -1,0 +1,48 @@
+[project]
+name = "vanast"
+version = "1.0.0"
+description = "Virtual try-on with human image animation (CVPR 2026)"
+readme = "README.md"
+license = "LicenseRef-Vanast-Academic-Research-1.0"
+license-files = ["LICENSE", "LICENSE-APACHE", "NOTICE"]
+requires-python = "==3.12.*"
+dependencies = [
+    "einops==0.8.1",
+    "gradio==6.34.0",
+    "huggingface-hub",
+    "imageio[ffmpeg]==2.37.0",
+    "numpy==2.2.6",
+    "onnxruntime==1.23.2",
+    "opencv-python-headless==4.12.0.88",
+    "pillow==11.3.0",
+    "safetensors==0.6.2",
+    "spaces",
+    "tokenizers==0.22.1",
+    "torch==2.9.1",
+    "tqdm==4.67.1",
+]
+
+[tool.uv]
+package = false
+environments = [
+    "sys_platform == 'linux' and platform_machine == 'x86_64'",
+    "sys_platform == 'linux' and platform_machine == 'aarch64'",
+    "sys_platform == 'win32' and platform_machine == 'AMD64'",
+    "sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
+
+[tool.uv.sources]
+torch = [
+    { index = "cuda128", marker = "sys_platform == 'win32' or platform_machine == 'x86_64'" },
+    { index = "cuda130", marker = "sys_platform == 'linux' and platform_machine == 'aarch64'" },
+]
+
+[[tool.uv.index]]
+name = "cuda128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[[tool.uv.index]]
+name = "cuda130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true

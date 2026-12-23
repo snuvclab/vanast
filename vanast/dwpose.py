@@ -5,6 +5,7 @@ Changed by the Vanast authors.
 """
 import colorsys
 import math
+import os
 
 import cv2
 import numpy as np
@@ -43,8 +44,10 @@ def non_maximum_suppression(boxes, scores, max_overlap=0.45):
 
 class DWPose:
     def __init__(self, detector, estimator):
-        self.detector = onnxruntime.InferenceSession(detector, providers=["CPUExecutionProvider"])
-        self.estimator = onnxruntime.InferenceSession(estimator, providers=["CPUExecutionProvider"])
+        options = onnxruntime.SessionOptions()
+        options.intra_op_num_threads = min(8, os.cpu_count())  # by default it counts all cores of a shared server, which is slow
+        self.detector = onnxruntime.InferenceSession(detector, options, providers=["CPUExecutionProvider"])
+        self.estimator = onnxruntime.InferenceSession(estimator, options, providers=["CPUExecutionProvider"])
 
     def detect_people(self, image, size=640):
         """Boxes [N, 4] as x1, y1, x2, y2 from YOLOX."""

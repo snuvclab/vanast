@@ -3,7 +3,7 @@ name = "vanast"
 version = "1.0.0"
 description = "Virtual try-on with human image animation (CVPR 2026)"
 readme = "README.md"
-license = "LicenseRef-Vanast-Academic-Research-1.0"
+license = "LicenseRef-Academic-Research-1.0"
 license-files = ["LICENSE", "LICENSE-APACHE", "NOTICE"]
 requires-python = "==3.12.*"
 dependencies = [

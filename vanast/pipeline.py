@@ -18,7 +18,7 @@ from .video import read_image, read_pose_video
 NEGATIVE_PROMPT = "Twisted body, limb deformities, text captions, comic, static, ugly, error, messy code."
 DTYPE = torch.bfloat16
 
-VANAST = ("HyunsooCha/Vanast-1.3B", "main")
+VANAST = ("HyunsooCha/Vanast", "ca8ab59d16cae9d672f5601bccde770679d80153")
 WAN = ("Wan-AI/Wan2.1-VACE-1.3B", "574e6a744642ce3bee319afc31496b88bde8aac4")
 DWPOSE = ("yzd-v/DWPose", "1a7144101628d69ee7a3768d1ee3a094070dc388")
 

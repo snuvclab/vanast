@@ -5,6 +5,8 @@
 <a href="https://arxiv.org/abs/2604.04934"><img src='https://img.shields.io/badge/arXiv-2604.04934-b31b1b.svg?style=for-the-badge' alt='arXiv'></a>
 <a href="https://arxiv.org/pdf/2604.04934.pdf"><img src='https://img.shields.io/badge/Paper-PDF-green?style=for-the-badge' alt='Paper PDF'></a>
 <a href="https://hyunsoocha.github.io/vanast/"><img src='https://img.shields.io/badge/Project-Page-blue?style=for-the-badge' alt='Project Page'></a>
+<a href="https://huggingface.co/HyunsooCha/Vanast"><img src='https://img.shields.io/badge/Hugging%20Face-Model-yellow?style=for-the-badge' alt='Model'></a>
+<a href="https://huggingface.co/spaces/HyunsooCha/Vanast"><img src='https://img.shields.io/badge/Hugging%20Face-Demo-yellow?style=for-the-badge' alt='Demo'></a>
 
 ### CVPR 2026 Highlight
 
@@ -26,7 +28,7 @@ It is released for academic, non-commercial use only ([license](#license)).
 
 ## News
 
-- **[2026.12]** The inference code is released.
+- **[2026.12]** The inference code, the [weights](https://huggingface.co/HyunsooCha/Vanast) and a [demo](https://huggingface.co/spaces/HyunsooCha/Vanast) are released.
 - **[2026.04]** Paper accepted to **CVPR 2026** as a **Highlight**!
 - **[2026.04]** [arXiv preprint](https://arxiv.org/abs/2604.04934) and [project page](https://hyunsoocha.github.io/vanast/) are released.
 
@@ -45,7 +47,6 @@ On Windows, run `powershell -ExecutionPolicy Bypass -File install.ps1` instead o
 The installer is tested on Windows, the generation only on Linux. Windows 11 with Smart App Control turned on blocks PyTorch (`WinError 4551`), so Vanast does not run there.
 
 The first run downloads the model files from the Hugging Face Hub.
-**The Vanast weights are not public yet.** Until then, the code runs only with a local weights file (`--transformer`).
 
 ## Run
 
@@ -95,8 +96,8 @@ A video of 65 frames takes about 3 minutes on an RTX PRO 6000.
 - [x] Release project page
 - [x] Release arXiv paper
 - [x] Release inference code
-- [ ] Release pretrained weights
-- [ ] Release Gradio demo
+- [x] Release pretrained weights
+- [x] Release Gradio demo
 
 ## Abstract
 
@@ -122,7 +123,7 @@ The code builds on [Wan2.1](https://github.com/Wan-Video/Wan2.1), [VACE](https:/
 
 ## License
 
-Vanast is for academic, non-commercial use only, under the [Vanast Academic Research License](LICENSE).
+Vanast is for academic, non-commercial use only, under the [Academic Research License 1.0](LICENSE).
 
 - Commercial use is not allowed. This includes products, services, paid work and internal use by a company.
 - Do not alter or animate an image of a real person without the consent of that person.

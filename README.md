@@ -59,7 +59,7 @@ The first run downloads the model files from the Hugging Face Hub.
     --output outputs/result.mp4
 ```
 
-The people, garments and motions in `examples/` are AI-generated, with [Z-Image](https://huggingface.co/Tongyi-MAI/Z-Image) and [Wan2.1](https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B).
+The people, garments and motions in `examples/` are AI-generated, with [Z-Image](https://huggingface.co/Tongyi-MAI/Z-Image) and [Wan2.2](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B).
 
 | Input | Notes |
 |---|---|

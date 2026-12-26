@@ -47,7 +47,7 @@ def example(folder):
 with gr.Blocks(title="Vanast", delete_cache=(600, 600)) as demo:  # delete uploads and results after 10 minutes
     gr.Markdown("# Vanast: Virtual Try-On with Human Image Animation\n"
                 "[Paper](https://arxiv.org/abs/2604.04934) · [Project page](https://hyunsoocha.github.io/vanast/) · "
-                "[Code](https://github.com/snuvclab/vanast)\n\n"
+                "[Code](https://github.com/snuvclab/Vanast)\n\n"
                 "The result follows the first 81 frames of the motion video, at 432x768 and 16 fps.\n\n"
                 "On Hugging Face, log in first. One video of 81 frames uses up the daily GPU time of a free account.\n\n"
                 "For academic, non-commercial use only. Use only images of people who agreed, and say that the result is AI-generated.")

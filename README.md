@@ -38,8 +38,8 @@ You need an NVIDIA GPU with 16 GB of memory and driver 570 or newer, on Linux or
 The installer brings its own Python and PyTorch. It needs no conda, CUDA toolkit or administrator rights, and writes only to this folder and the download cache.
 
 ```bash
-git clone https://github.com/snuvclab/vanast.git
-cd vanast
+git clone https://github.com/snuvclab/Vanast.git
+cd Vanast
 ./install.sh
 ```
 
